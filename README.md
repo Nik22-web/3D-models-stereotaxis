@@ -11,6 +11,7 @@ This repository contains the design files and assembly documentation associated 
 **Authors:**  
 Kurtova A.I., Esetov N.S., Khamitova Ya.D., Nosov M., Shipunova V.O.
 
+DOI: https://doi.org/10.1016/j.jneumeth.2026.110947
 ---
 
 ## Overview
@@ -323,7 +324,7 @@ If you use the original design files provided in this repository or substantiall
 A 3D-Printed Open-Source Stereotaxic Platform for Orthotopic Glioma Cell Implantation into the Mouse Striatum.  
 Journal of Neuroscience Methods.**
 
-Final bibliographic information and DOI will be added after publication.
+DOI: https://doi.org/10.1016/j.jneumeth.2026.110947
 
 ---
 
